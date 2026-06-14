@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>林承遠先生｜互動式人生檔案</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="variant-interactive">
+    <header class="interactive-header">
+      <a class="brand" href="#">
+        <span class="brand-mark">承</span>
+        <span>
+          <strong>林承遠先生</strong>
+          <small>互動式人生檔案</small>
+        </span>
+      </a>
+      <nav>
+        <a href="#story">故事</a>
+        <a href="#timeline">時間軸</a>
+        <a href="#map">足跡</a>
+        <a href="#library">資料庫</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="story" class="interactive-hero">
+        <div class="interactive-copy">
+          <h1>一位外交官的視野、判斷與人生選擇</h1>
+          <p>
+            透過可點選的時間軸、地區足跡與資料分類，讀者可以依自己的興趣探索林承遠先生的外交生涯。
+          </p>
+          <div class="metric-row">
+            <span><strong>30+</strong>年外交服務</span>
+            <span><strong>3</strong>大區域足跡</span>
+            <span><strong>4</strong>類資料典藏</span>
+          </div>
+        </div>
+        <div class="interactive-portrait">
+          <img src="assets/portrait-international.png" alt="林承遠先生形象照" />
+        </div>
+      </section>
+
+      <section id="timeline" class="interactive-section">
+        <div class="section-heading">
+          <h2>互動時間軸</h2>
+          <p>點選年份查看該階段的重點故事。</p>
+        </div>
+        <div class="timeline-explorer">
+          <div class="year-tabs" role="tablist" aria-label="生平年份">
+            <button class="year-tab active" data-year="1950s">1950s</button>
+            <button class="year-tab" data-year="1973">1973</button>
+            <button class="year-tab" data-year="1988">1988</button>
+            <button class="year-tab" data-year="2006">2006</button>
+          </div>
+          <article class="year-card" aria-live="polite">
+            <time id="yearLabel">1950s</time>
+            <h3 id="yearTitle">出生於台南</h3>
+            <p id="yearText">成長於重視教育與責任的家庭，青年時期即對語言與國際新聞產生興趣。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="map" class="interactive-section region-explorer">
+        <div class="section-heading">
+          <h2>外交足跡</h2>
+          <p>切換地區，查看不同階段的工作重點。</p>
+        </div>
+        <div class="region-layout">
+          <div class="interactive-map">
+            <button class="map-dot dot-asia active" data-region="asia" aria-label="亞洲"></button>
+            <button class="map-dot dot-europe" data-region="europe" aria-label="歐洲"></button>
+            <button class="map-dot dot-america" data-region="america" aria-label="北美"></button>
+          </div>
+          <article class="region-card" aria-live="polite">
+            <span id="regionLabel">亞洲</span>
+            <h3 id="regionTitle">區域合作與青年交流</h3>
+            <p id="regionText">參與區域交流、青年訪問與僑界活動，在熟悉的文化脈絡裡建立跨國合作基礎。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="library" class="interactive-section library-section">
+        <div class="section-heading">
+          <h2>資料庫</h2>
+          <p>依類型篩選照片、文章、影音與書信。</p>
+        </div>
+        <div class="filter-row" aria-label="資料篩選">
+          <button class="filter active" data-filter="all">全部</button>
+          <button class="filter" data-filter="photo">照片</button>
+          <button class="filter" data-filter="video">影音</button>
+          <button class="filter" data-filter="writing">文章</button>
+          <button class="filter" data-filter="letter">家書</button>
+        </div>
+        <div class="library-grid">
+          <button class="library-item photo-a" data-type="photo" data-title="家庭合影"><span>照片</span><strong>家庭合影</strong></button>
+          <button class="library-item photo-b" data-type="photo" data-title="駐外生活"><span>照片</span><strong>駐外生活</strong></button>
+          <button class="library-item" data-type="video" data-title="外交不是距離"><span>影音</span><strong>外交不是距離</strong></button>
+          <button class="library-item" data-type="writing" data-title="三十年海外觀察"><span>文章</span><strong>三十年海外觀察</strong></button>
+          <button class="library-item letter" data-type="letter" data-title="手寫家書"><span>家書</span><strong>手寫家書</strong></button>
+          <button class="library-item" data-type="writing" data-title="家人眼中的溫柔與堅定"><span>專文</span><strong>家人眼中的溫柔與堅定</strong></button>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="archive-dialog" id="archiveDialog">
+      <button class="dialog-close" aria-label="關閉">×</button>
+      <h3 id="dialogTitle">資料標題</h3>
+      <p>正式網站可在這裡顯示照片大圖、文章摘要、影片嵌入或家書掃描檔。</p>
+    </dialog>
+
+    <footer>
+      <p>林承遠先生｜互動式人生檔案</p>
+      <p>聯絡信箱 contact@example.com</p>
+    </footer>
+
+    <script src="interactive.js"></script>
+  </body>
+</html>
