@@ -9,6 +9,18 @@ cd /Users/wulala/Downloads/Helper/diplomat-bio-demos
 python3 -m http.server 4180 --bind 0.0.0.0
 ```
 
+## GitHub Pages 預覽
+
+```text
+首頁：https://wulalainlondon.github.io/diplomat-bio-demos/
+低互動版：https://wulalainlondon.github.io/diplomat-bio-demos/low.html
+中互動版：https://wulalainlondon.github.io/diplomat-bio-demos/medium.html
+高互動版：https://wulalainlondon.github.io/diplomat-bio-demos/high.html
+航線互動版：https://wulalainlondon.github.io/diplomat-bio-demos/flight.html
+老式 PHP 風格版：https://wulalainlondon.github.io/diplomat-bio-demos/ktli-simple.html
+中配傳統資訊版：https://wulalainlondon.github.io/diplomat-bio-demos/ktli-mid.html
+```
+
 ## Tailscale 預覽
 
 目前這台 Mac 的 Tailscale URL：
